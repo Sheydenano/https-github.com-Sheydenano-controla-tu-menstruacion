@@ -1,0 +1,7 @@
+ubuntu@sandbox:~$ cd /home/ubuntu/
+controla_tu_menstruacion && git remote set-url origin
+https://github.com/Sheydenano/controla-tu-
+menstruacion.git && git branch -M main && git push -u
+origin main 2>&1 | head -50
+error: No such remote 'origin'
+ubuntu@sandbox:~/controla_tu_menstruacion $
